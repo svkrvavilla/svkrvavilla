@@ -5,20 +5,6 @@ Software Engineer — Desktop Systems, Full-Stack & AI Evaluation · Hyderabad, 
 
 ---
 
-## Open-Source Contributions
-
-### [NectarLink (`thtbee/nectarlink`)](https://github.com/thtbee/nectarlink) — 9.2k+ ⭐ · Top-6 All-Time Contributor · macOS Port
-Authored 20 landed commits on `main` bringing the Rust Android-to-PC desktop suite to macOS:
-- **Display & Recording:** Phone screen mirroring (`#410`), MP4 screen recording via shared Unix muxer (`#414`), and CoreMediaIO Camera Extension virtual camera (`#417`).
-- **Audio & Storage:** AudioQueue PCM playback & mic routing (`#411`), ScreenCaptureKit system audio capture (`#415`), instant CoreAudio volume/mute (`#419`), and mounting phone storage in Finder via loopback WebDAV (`#416`).
-- **macOS UX & Packaging:** Native menu bar tray, close-to-tray & Dock reopen (`#412`, `#426`), and `.app` / `.dmg` release packaging (`#413`, `#24`).
-- **[View commits on `main`](https://github.com/thtbee/nectarlink/commits/main/?author=svkrvavilla)**
-
-### [Mate-Engine-Mac-X (`CJackHwang/Mate-Engine-Mac-X`)](https://github.com/CJackHwang/Mate-Engine-Mac-X)
-- Merged macOS fixes resolving 15–20 FPS choppy rendering during screen recording and 0-byte settings file / offline Discord startup crashes ([`#2`, `#3`](https://github.com/CJackHwang/Mate-Engine-Mac-X/pulls?q=is%3Apr+author%3Asvkrvavilla+is%3Amerged)).
-
----
-
 ## Featured Projects
 
 ### macOS & Full-Stack Applications
@@ -38,6 +24,20 @@ Authored 20 landed commits on `main` bringing the Rust Android-to-PC desktop sui
 ### Personal Systems & AI Tooling
 - **Local AI Archive & Knowledge Search Engine (LifeOS)** *(Python, SQLite FTS5, HTML/JS — Local)*
   Local-first ingestion pipeline, CLI query engine, and interactive offline graph viewer indexing 954 AI conversations (12,216 messages, 1,332 attachments) with sub-second SQLite FTS5 full-text search.
+
+---
+
+## Open-Source Contributions
+
+### [NectarLink (`thtbee/nectarlink`)](https://github.com/thtbee/nectarlink) — 9.2k+ ⭐ · Top-6 All-Time Contributor · macOS Port
+Authored 20 landed commits on `main` bringing the Rust Android-to-PC desktop suite to macOS:
+- **Display & Recording:** Phone screen mirroring (`#410`), MP4 screen recording via shared Unix muxer (`#414`), and CoreMediaIO Camera Extension virtual camera (`#417`).
+- **Audio & Storage:** AudioQueue PCM playback & mic routing (`#411`), ScreenCaptureKit system audio capture (`#415`), instant CoreAudio volume/mute (`#419`), and mounting phone storage in Finder via loopback WebDAV (`#416`).
+- **macOS UX & Packaging:** Native menu bar tray, close-to-tray & Dock reopen (`#412`, `#426`), and `.app` / `.dmg` release packaging (`#413`, `#24`).
+- **[View commits on `main`](https://github.com/thtbee/nectarlink/commits/main/?author=svkrvavilla)**
+
+### [Mate-Engine-Mac-X (`CJackHwang/Mate-Engine-Mac-X`)](https://github.com/CJackHwang/Mate-Engine-Mac-X)
+- Merged macOS fixes resolving 15–20 FPS choppy rendering during screen recording and 0-byte settings file / offline Discord startup crashes ([`#2`, `#3`](https://github.com/CJackHwang/Mate-Engine-Mac-X/pulls?q=is%3Apr+author%3Asvkrvavilla+is%3Amerged)).
 
 ---
 
