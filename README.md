@@ -36,12 +36,10 @@ Authored 20 landed commits on `main` bringing the Rust Android-to-PC desktop sui
 - **macOS UX & Packaging:** Native menu bar tray, close-to-tray & Dock reopen (`#412`, `#426`), and `.app` / `.dmg` release packaging (`#413`, `#24`).
 - **[View commits on `main`](https://github.com/thtbee/nectarlink/commits/main/?author=svkrvavilla)**
 
-### [Mate-Engine-Mac-X (`CJackHwang/Mate-Engine-Mac-X`)](https://github.com/CJackHwang/Mate-Engine-Mac-X)
-- Merged macOS fixes resolving 15–20 FPS choppy rendering during screen recording and 0-byte settings file / offline Discord startup crashes ([`#2`, `#3`](https://github.com/CJackHwang/Mate-Engine-Mac-X/pulls?q=is%3Apr+author%3Asvkrvavilla+is%3Amerged)).
-
 ---
 
 ## Core Stack
-- **Languages:** Python, Swift, Rust, SQL, TypeScript / JavaScript
-- **Backend & Data:** SQLite / FTS5, REST APIs, Cloudflare Workers & D1, SQL Migrations & Indexing
-- **Systems & AI:** macOS (AppKit / SwiftUI / WebKit), Git & GitHub Actions, LLM Evaluation & RLHF / RLVR
+- **Languages:** Python, Swift, Rust, SQL (SQLite / FTS5), TypeScript / JavaScript
+- **Backend & Data:** RESTful APIs, Webhooks, Auth & Access Control, Cloudflare Workers & D1, SQL Migrations & Indexing
+- **AI Systems & Workflows:** LLM Evaluation & Hallucination Testing, Prompt & Context Engineering, RLHF / RLVR Rubrics, Computer-Use (GUI) Grounding, AI Coding Agents (Claude Code, Cursor), MCP Concepts
+- **Systems & Engineering:** macOS (AppKit / SwiftUI / WebKit), Git & GitHub (PRs, Code Review, Actions CI/CD), Automated Testing & QA
